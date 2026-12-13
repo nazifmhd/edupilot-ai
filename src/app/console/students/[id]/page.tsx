@@ -382,7 +382,7 @@ function ProgressTab({ st }: { st: Student }) {
   const courses = s.courses.filter((c) => c.programId === st.programId);
   const runs = s.aiRuns.filter((r) => r.agent === "progress" && r.subject === st.id);
   return (
-    <div className="grid gap-5 xl:grid-cols-[1fr_26rem]">
+    <div className="grid gap-5 xl:grid-cols-[minmax(0,1fr)_26rem]">
       <div className="space-y-5">
         <Card className="p-5">
           <div className="flex flex-wrap items-center gap-3">

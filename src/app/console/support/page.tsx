@@ -61,7 +61,7 @@ function Support() {
         </Callout>
       )}
 
-      <div className="mt-5 grid gap-5 xl:grid-cols-[1fr_22rem]">
+      <div className="mt-5 grid gap-5 xl:grid-cols-[minmax(0,1fr)_22rem]">
         <Card>
           <div className="border-b border-line-2 p-4">
             <Tabs

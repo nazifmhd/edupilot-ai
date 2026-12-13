@@ -93,7 +93,7 @@ function Gradebook() {
         <Stat label="Flagged for intervention" value={rows.filter((r) => r.snap.risk !== "low").length} tone="rose" icon={<AlertTriangle className="h-4 w-4" />} />
       </div>
 
-      <div className="mt-5 grid gap-5 xl:grid-cols-[1fr_20rem]">
+      <div className="mt-5 grid gap-5 xl:grid-cols-[minmax(0,1fr)_20rem]">
         <Card className="overflow-hidden">
           <Table>
             <thead>

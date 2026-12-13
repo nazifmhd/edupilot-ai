@@ -54,7 +54,7 @@ export default function ApplyHome() {
         </div>
       </section>
 
-      <div className="mt-10 grid gap-8 xl:grid-cols-[1fr_25rem]">
+      <div className="mt-10 grid gap-8 xl:grid-cols-[minmax(0,1fr)_25rem]">
         <section id="programmes">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
             <h2 className="font-display text-2xl font-semibold text-ink">Programmes</h2>

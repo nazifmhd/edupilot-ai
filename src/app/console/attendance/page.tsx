@@ -94,7 +94,7 @@ function Attendance() {
         <Stat label="Guardian notices sent" value={s.notifications.filter((n) => n.related === "attendance").length} tone="violet" icon={<BellRing className="h-4 w-4" />} hint="simulated SMS" />
       </div>
 
-      <div className="mt-5 grid gap-5 xl:grid-cols-[1fr_22rem]">
+      <div className="mt-5 grid gap-5 xl:grid-cols-[minmax(0,1fr)_22rem]">
         <Card>
           <CardHeader title="Sessions" subtitle="This week and last week · pending registers first" />
           {sessions.length === 0 ? (

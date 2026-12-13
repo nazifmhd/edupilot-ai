@@ -41,7 +41,7 @@ function Programs() {
         ))}
       </div>
 
-      <div className="mt-4 grid gap-5 xl:grid-cols-[1fr_22rem]">
+      <div className="mt-4 grid gap-5 xl:grid-cols-[minmax(0,1fr)_22rem]">
         <div>
           <div className="grid gap-4 md:grid-cols-2">
             {courses.map((c) => {

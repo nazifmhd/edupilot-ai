@@ -88,7 +88,7 @@ function AppStatusCard({ app, onAsk }: { app: Application; onAsk: () => void }) 
         </ol>
       )}
 
-      <div className="grid gap-5 p-5 md:grid-cols-[1fr_16rem]">
+      <div className="grid gap-5 p-5 md:grid-cols-[minmax(0,1fr)_16rem]">
         <div>
           {app.status === "Offer made" && (
             <Callout tone="violet" icon={<PartyPopper className="h-4 w-4" />} title="Congratulations — you have an offer!">

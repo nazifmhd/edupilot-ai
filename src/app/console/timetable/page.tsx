@@ -93,7 +93,7 @@ function Timetable() {
         </div>
       )}
 
-      <div className="grid gap-5 2xl:grid-cols-[1fr_24rem]">
+      <div className="grid gap-5 2xl:grid-cols-[minmax(0,1fr)_24rem]">
         <Card className="overflow-hidden">
           <div className="flex flex-col gap-3 border-b border-line-2 p-4 md:flex-row md:items-center">
             <Tabs

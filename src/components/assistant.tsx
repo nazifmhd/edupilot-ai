@@ -341,5 +341,5 @@ function Para({ text }: { text: string }) {
       </>
     );
   }
-  return <p>{text}</p>;
+  return <p className="whitespace-pre-line">{text}</p>;
 }

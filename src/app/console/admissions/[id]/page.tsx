@@ -137,7 +137,7 @@ function ApplicationDetail() {
         </Callout>
       )}
 
-      <div className="mt-5 grid gap-5 xl:grid-cols-[1fr_24rem]">
+      <div className="mt-5 grid gap-5 xl:grid-cols-[minmax(0,1fr)_24rem]">
         <div className="space-y-5">
           <Card>
             <CardHeader title="Completeness checklist" subtitle="Calculated by rules, shared with the applicant and the Admissions Assistant" action={<span className="text-sm font-bold text-ink tabular-nums">{pct}%</span>} />

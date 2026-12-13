@@ -32,7 +32,7 @@ function SettingsInner() {
   return (
     <>
       <PageHeader eyebrow="Governance" title="Settings" description="White-label branding and demo controls." />
-      <div className="grid gap-5 xl:grid-cols-[1fr_24rem]">
+      <div className="grid gap-5 xl:grid-cols-[minmax(0,1fr)_24rem]">
         <Card>
           <CardHeader title="Branding" subtitle="Each client sees the demo in their own name and colours" icon={<Palette className="h-4 w-4" />} />
           <div className="grid gap-4 p-5 pt-0 sm:grid-cols-2">
